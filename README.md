@@ -1,0 +1,1 @@
+Designed an online quiz website where user have to sign up, log in, select a subject, attempt the quiz, submit their responses, and view their scores. Built the complete frontend using HTML, CSS, and JavaScript.
