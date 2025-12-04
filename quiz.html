@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container large-box">
+  <!-- Header -->
+  <header>
+    <h1>🎓 Quiz App</h1>
+    <div id="loggedUser"></div>
+  </header>
+
+  <h2 id="welcomeUser"></h2>
+  <button class="btn-secondary" onclick="goBack()">⬅ Back</button>
+
+  <h3>Select Subject</h3>
+  <select id="category" onchange="loadQuiz()"></select>
+
+  <div id="quizContainer"></div>
+  <button class="btn-primary" onclick="submitQuiz()">Submit</button>
+  <div id="resultContainer" class="result"></div>
+
+  <!-- Admin Panel -->
+  <div id="adminPanel" class="admin-panel">
+    <h3>🛠 Admin Panel</h3>
+
+    <div class="admin-section">
+      <h4>Add New Subject</h4>
+      <input type="text" id="newSubject" placeholder="Subject Name">
+      <button class="btn-success" onclick="addNewSubject()">Add</button>
+      <button class="btn-info" onclick="addSubjectWithQuestions()">Add with Questions</button>
+    </div>
+
+    <div class="admin-section">
+      <h4>Modify Subject Questions</h4>
+      <select id="modifySubjectSelect"></select>
+      <button class="btn-warning" onclick="editSubject()">Edit</button>
+    </div>
+
+    <div class="admin-section">
+      <h4>Delete Subject</h4>
+      <select id="deleteSubjectSelect"></select>
+      <button class="btn-danger" onclick="deleteSubject()">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

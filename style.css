@@ -1,0 +1,123 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 380px;
+}
+
+.large-box {
+  width: 600px;
+}
+
+.auth-box {
+  width: 350px;
+}
+
+h1, h2, h3, h4 {
+  margin: 10px 0;
+  color: #007BFF;
+}
+
+input[type=text], input[type=password], select {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 8px 5px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.btn-primary { background: #007BFF; color: white; }
+.btn-success { background: #28a745; color: white; }
+.btn-danger { background: #dc3545; color: white; }
+.btn-warning { background: #ffc107; color: black; }
+.btn-secondary { background: #6c757d; color: white; }
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 20px;
+  background:#007BFF;
+  color:white;
+  border-radius:10px;
+  margin-bottom: 15px;
+}
+
+#loggedUser { font-size: 18px; font-weight: bold; }
+
+.question {
+  text-align: left;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.result {
+  margin-top:20px;
+  font-weight:bold;
+  color:green;
+}
+
+.admin-panel {
+  display:none;
+  margin-top:30px;
+  padding:20px;
+  border:2px solid #007BFF;
+  border-radius:12px;
+  background:#f0f8ff;
+  text-align: left;
+}
+
+.admin-section {
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #007BFF;
+  padding: 8px;
+}
+
+th {
+  background: #007BFF;
+  color: white;
+}
+
+
+.main-title {
+  color: #080808;  /* Blue */
+}

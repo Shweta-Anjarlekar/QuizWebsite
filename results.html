@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Results - Leaderboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container large-box">
+  <h2>📊 Quiz Results (Leaderboard)</h2>
+  <table id="resultsTable">
+    <thead>
+      <tr>
+        <th>User</th>
+        <th>Score</th>
+        <th>Rupees Earned (₹)</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <button class="btn-secondary" onclick="goBack()">⬅ Back to Quiz</button>
+</div>
+
+<script>
+function goBack(){ window.location.href="quiz.html"; }
+function loadResults(){
+  const history=JSON.parse(localStorage.getItem("quizHistory"))||[];
+  const tbody=document.querySelector("#resultsTable tbody");
+  tbody.innerHTML="";
+  if(history.length===0){ tbody.innerHTML=`<tr><td colspan="4">No results yet.</td></tr>`; return; }
+  history.forEach(item=>{
+    tbody.innerHTML+=`<tr>
+      <td>${item.user}</td>
+      <td>${item.score}</td>
+      <td>₹${item.rupees||item.score*10}</td>
+      <td>${item.date}</td>
+    </tr>`;
+  });
+}
+loadResults();
+</script>
+</body>
+</html>
